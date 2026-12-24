@@ -30,4 +30,4 @@ vim.api.nvim_create_autocmd('LspAttach', {
     end,
 })
 
-vim.lsp.enable({ "clangd", "lua_ls", "ruff" })
+vim.lsp.enable({ "clangd", "lua_ls", "ruff", "ty" })
